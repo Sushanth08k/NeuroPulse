@@ -63,12 +63,20 @@ cd backend
 npm install
 ```
 
-Create a `.env` file:
+Copy the example file and fill in your values:
+
+```bash
+cd backend
+cp .env.example .env
+```
+
+Use this `.env` file for local secrets:
 
 ```
 MONGO_URI=mongodb://localhost:27017/neuropulse
 JWT_SECRET=your_secret_here
 PORT=3000
+AI_SERVICE_URL=http://localhost:5000
 ```
 
 ```bash
